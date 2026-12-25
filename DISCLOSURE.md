@@ -318,3 +318,9 @@ All of section 9 is **[not tested]** unless it says otherwise.
 ## 11. Changes
 
 **December 25, 2026:** first published, version 1.0.
+
+**December 25, 2026:** added links to copies saved by the Internet Archive on the day of publication. No other change.
+
+- Blog post: https://web.archive.org/web/20261225180022/https://al-engr.com/hammer-fall-motion-sensor-disclosure.html
+- Repository: https://web.archive.org/web/20261225180045/https://github.com/milo-the-machine/inertial-hammer-fall
+- This document, version 1.0: https://web.archive.org/web/20261225180107/https://raw.githubusercontent.com/milo-the-machine/inertial-hammer-fall/v1.0/DISCLOSURE.md
